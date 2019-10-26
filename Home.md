@@ -1,4 +1,5 @@
-Welcome to the PSP wiki!
+De momento es sólo una prueba...
+ 
 ~~~java
 public class HolaMundo {
 
